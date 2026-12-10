@@ -10,7 +10,7 @@
     <PackageVersion Include="Microsoft.EntityFrameworkCore.Relational" Version="11.0.1" />
     <PackageVersion Include="Microsoft.EntityFrameworkCore.SqlServer" Version="11.0.1" />
     <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
-    <PackageVersion Include="Microsoft.SqlServer.SqlManagementObjects" Version="181.46.0" />
+    <PackageVersion Include="Microsoft.SqlServer.SqlManagementObjects" Version="181.48.0" />
     <PackageVersion Include="Microsoft.SqlServer.TransactSql.ScriptDom" Version="180.154.0" />
     <PackageVersion Include="Naiad" Version="2.4.1" />
     <PackageVersion Include="Naiad.ImageSharp" Version="2.4.1" />
