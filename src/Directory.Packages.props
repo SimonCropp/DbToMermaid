@@ -3,9 +3,9 @@
     <CentralPackageTransitivePinningEnabled>true</CentralPackageTransitivePinningEnabled>
   </PropertyGroup>
   <ItemGroup>
-    <PackageVersion Include="CliFx" Version="3.0.1" />
+    <PackageVersion Include="CliFx" Version="3.1.0" />
     <PackageVersion Include="LocalDb" Version="28.1.1" />
-    <PackageVersion Include="MarkdownSnippets.MsBuild" Version="30.0.1" />
+    <PackageVersion Include="MarkdownSnippets.MsBuild" Version="31.0.0" />
     <PackageVersion Include="Microsoft.Data.SqlClient" Version="8.0.0" />
     <PackageVersion Include="Microsoft.EntityFrameworkCore.Relational" Version="11.0.1" />
     <PackageVersion Include="Microsoft.EntityFrameworkCore.SqlServer" Version="11.0.1" />
@@ -15,7 +15,7 @@
     <PackageVersion Include="Naiad" Version="2.4.1" />
     <PackageVersion Include="Naiad.ImageSharp" Version="2.4.1" />
     <PackageVersion Include="ProjectDefaults" Version="1.0.194" />
-    <PackageVersion Include="TUnit" Version="1.90.6" />
+    <PackageVersion Include="TUnit" Version="1.92.1" />
     <PackageVersion Include="Verify.TUnit" Version="33.9.0" />
     <PackageVersion Include="System.Security.Cryptography.Pkcs" Version="11.0.1" />
   </ItemGroup>
