@@ -15,7 +15,7 @@
     <PackageVersion Include="Microsoft.SqlServer.TransactSql.ScriptDom" Version="180.154.0" />
     <PackageVersion Include="Naiad" Version="2.4.1" />
     <PackageVersion Include="Naiad.ImageSharp" Version="2.4.1" />
-    <PackageVersion Include="ProjectDefaults" Version="1.0.194" />
+    <PackageVersion Include="ProjectDefaults" Version="1.0.195" />
     <PackageVersion Include="TUnit" Version="1.95.0" />
     <PackageVersion Include="Verify.TUnit" Version="33.9.2" />
     <PackageVersion Include="System.Security.Cryptography.Pkcs" Version="11.0.1" />
