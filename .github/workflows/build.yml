@@ -55,6 +55,16 @@ jobs:
       - name: Build
         run: dotnet build src --configuration Release ${{ env.VERSION_ARGUMENT }}
 
+      # Some runner disks report a sector size above 4 KB, which LocalDB cannot handle
+      # (misaligned log IOs, then error 5173 opening master.mdf). Force a sector size it accepts.
+      # https://learn.microsoft.com/troubleshoot/sql/database-engine/database-file-operations/troubleshoot-os-4kb-disk-sector-size
+      - name: Work around LocalDB disk sector size
+        shell: pwsh
+        run: |
+          New-ItemProperty -Path "HKLM:\SYSTEM\CurrentControlSet\Services\stornvme\Parameters\Device" -Name "ForcedPhysicalSectorSizeInBytes" -PropertyType MultiString -Value "* 4095" -Force
+          sqllocaldb stop MSSQLLocalDB -k 2>$null
+          exit 0
+
       - name: Test
         shell: bash
         run: |
