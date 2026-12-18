@@ -16,7 +16,7 @@
     <PackageVersion Include="Naiad" Version="2.4.1" />
     <PackageVersion Include="Naiad.ImageSharp" Version="2.4.1" />
     <PackageVersion Include="ProjectDefaults" Version="1.0.195" />
-    <PackageVersion Include="TUnit" Version="1.95.1" />
+    <PackageVersion Include="TUnit" Version="1.95.3" />
     <PackageVersion Include="Verify.TUnit" Version="33.9.4" />
     <PackageVersion Include="System.Security.Cryptography.Pkcs" Version="11.0.1" />
   </ItemGroup>
